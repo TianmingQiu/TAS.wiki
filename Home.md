@@ -35,4 +35,4 @@ Actually it is just a kind of particle filter.
 
 ## Trailor Modelling
 - [Paper 1](http://www.cec.uchile.cl/~martin/my_publications/my_conf_papers/teckchew_IROS2005.pdf)
-- [Paper 2](http://ai2-s2-pdfs.s3.amazonaws.com/2beb/7d8e2bcb282471bfa5f18abb7b933ff4614c.pdf) 
+- [Paper 2](https://pdfs.semanticscholar.org/2beb/7d8e2bcb282471bfa5f18abb7b933ff4614c.pdf) 
